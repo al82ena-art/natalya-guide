@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Твои денежные возможности | Наталья Тарабукина</title>
+<style>
+:root{--back:#e9e0d5;--paper:#faf6ef;--ink:#44342c;--title:#663b2c;--accent:#925940;--line:#dccbbb;--tile:#eee1d3;--card:#fffaf4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--back);color:var(--ink);font:1.0625rem/1.65 system-ui,sans-serif}
+main{max-width:960px;margin:auto;min-height:100vh;background:var(--paper)}
+header{padding:16px clamp(19px,6vw,60px);border-bottom:1px solid var(--line);color:var(--accent);font-size:.8125rem;letter-spacing:.13em;text-transform:uppercase}
+section{padding:clamp(24px,6vw,60px);border-bottom:1px solid var(--line);scroll-margin-top:1rem}
+article{max-width:68ch;margin:0 auto}
+h1,h2,h3,h4{font:400 1.15 Georgia,serif;color:var(--title);margin:0 0 .65em;overflow-wrap:anywhere}
+h1{font-size:clamp(2.5rem,6.5vw,4.5rem);max-width:13ch}
+h2{font-size:clamp(1.85rem,4.7vw,2.8rem)}
+h3{font-size:clamp(1.5rem,3.2vw,2rem);margin-top:1.05em}
+h4{font-size:1.36rem;margin-top:1.2em}
+p{margin:0 0 .85em}
+ul{margin:0 0 1rem;padding-left:1.4rem}
+li{margin-bottom:.43rem}
+li::marker{color:var(--accent)}
+strong{color:#633e30}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--title);outline-offset:4px}
+.cover{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(19px,5vw,48px);align-items:center}
+.cover p{color:var(--title);max-width:25ch;font-size:clamp(1.06rem,2.5vw,1.35rem);margin-bottom:1.2em}
+.cover img{display:block;width:100%;max-height:405px;border-radius:48% 48% 0 0;object-fit:cover;object-position:center 30%}
+.cta{border:0;background:var(--accent);color:white;display:inline-block;text-align:center;padding:12px 20px;font:inherit;font-weight:700;text-decoration:none}
+a.cta:hover{background:var(--title)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.tile{background:var(--tile);color:var(--title);display:grid;place-items:center;align-content:center;gap:5px;min-height:78px;padding:10px 3px;text-align:center;text-decoration:none;font-size:.94rem;overflow-wrap:anywhere}
+.tile:hover,.tile[aria-current="location"]{background:var(--accent);color:white}
+.symbol{font-family:"DejaVu Sans","Segoe UI Symbol","Apple Symbols",sans-serif;font-size:1.65rem;line-height:1;font-variant-emoji:text}
+.notice{margin:1rem 0 0;font-size:.88rem;color:#695249}
+.reading{background:var(--card)}
+.sign-title{display:flex;align-items:center;gap:14px;padding-bottom:.36em;border-bottom:1px solid var(--line)}
+.sign-title .symbol{font-size:1.9rem;color:var(--accent)}
+.offer{margin-top:1.8rem;padding:clamp(16px,4vw,28px);background:var(--tile);border:1px solid var(--line)}
+.offer h3{margin-top:0}
+.price{margin-top:1rem;font-size:1.12rem}
+.back{display:inline-block;margin-top:1rem;padding:.33rem 0}
+#praktikum{background:var(--tile)}
+.buy:disabled{background:#80523d;color:#fff}
+footer{padding:22px clamp(19px,6vw,60px);color:var(--accent)}
+@media(max-width:600px){
+  body{font-size:1rem}
+  .cover{grid-template-columns:1fr}
+  .cover img{max-width:305px;max-height:260px;margin:auto}
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .tile{font-size:.875rem}
+}
+</style></head>
+<body><main>
+<header>Наталья Тарабукина · астрология</header>
+<section class="cover"><div><h1>Твои денежные возможности</h1><p>Что поможет тебе больше зарабатывать в 2027 году?</p><a class="cta" href="#znaki">Выбрать свой знак</a></div><img src="data:image/jpeg;base64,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" alt="" width="225" height="313"></section>
+<section id="o-gaide"><article><p>Хочешь получать больше денег, но не знаешь, на чём ещё можешь зарабатывать?</p>
+<p>Возможно, у тебя уже есть профессия, образование, большой жизненный опыт, любимые увлечения и знания, которые ты пока никак не используешь для дополнительного заработка.</p>
+<p>А что, если среди всего этого уже скрываются твои денежные возможности?</p>
+<p>В этом гайде ты узнаешь:</p>
+<ul>
+<li>Главный денежный код своего знака зодиака.</li>
+<li>Что может тормозить рост твоего дохода.</li>
+<li>В каких сферах стоит поискать новые возможности.</li>
+<li>Какие модели заработка можно рассмотреть.</li>
+</ul>
+<p>Необязательно менять профессию, увольняться или начинать всё с нуля.</p>
+<p>Для начала посмотри, какие возможности ты могла не замечать раньше.</p></article></section>
+<section id="znaki"><h2 tabindex="-1"><strong>Выбирай свой знак зодиака.</strong></h2><nav class="grid" aria-label="Знаки зодиака"><a class="tile" href="#oven"><span aria-hidden="true" class="symbol">♈&#xFE0E;</span>Овен</a><a class="tile" href="#telets"><span aria-hidden="true" class="symbol">♉&#xFE0E;</span>Телец</a><a class="tile" href="#bliznetsy"><span aria-hidden="true" class="symbol">♊&#xFE0E;</span>Близнецы</a><a class="tile" href="#rak"><span aria-hidden="true" class="symbol">♋&#xFE0E;</span>Рак</a><a class="tile" href="#lev"><span aria-hidden="true" class="symbol">♌&#xFE0E;</span>Лев</a><a class="tile" href="#deva"><span aria-hidden="true" class="symbol">♍&#xFE0E;</span>Дева</a><a class="tile" href="#vesy"><span aria-hidden="true" class="symbol">♎&#xFE0E;</span>Весы</a><a class="tile" href="#skorpion"><span aria-hidden="true" class="symbol">♏&#xFE0E;</span>Скорпион</a><a class="tile" href="#strelets"><span aria-hidden="true" class="symbol">♐&#xFE0E;</span>Стрелец</a><a class="tile" href="#kozerog"><span aria-hidden="true" class="symbol">♑&#xFE0E;</span>Козерог</a><a class="tile" href="#vodoley"><span aria-hidden="true" class="symbol">♒&#xFE0E;</span>Водолей</a><a class="tile" href="#ryby"><span aria-hidden="true" class="symbol">♓&#xFE0E;</span>Рыбы</a></nav><p class="notice">Представленные направления — общие астрологические подсказки для поиска идей, а не индивидуальное назначение профессии или финансовый прогноз.</p></section>
+<section id="oven" class="reading" aria-labelledby="oven-title">
+      <article><h2 class="sign-title" id="oven-title" tabindex="-1"><span aria-hidden="true" class="symbol">♈&#xFE0E;</span>Овен</h2>
+      <h3>Главный денежный код — инициатива, самостоятельность и действие</h3>
+<p>Твоя сильная сторона — способность первой включаться в процесс, пробовать новое, принимать решения и действовать там, где другие ещё сомневаются.</p>
+<p>Тебе может быть интересно создавать что-то с нуля, самостоятельно определять направление своей работы, проверять собственные возможности и достигать конкретных результатов.</p>
+<p>Ты способна не только вдохновлять других людей и вести их за собой, но и самостоятельно создавать результат своими руками.</p>
+<p>Для тебя важно не просто выполнять поставленные задачи, а иметь возможность проявлять инициативу, предлагать решения и видеть собственные достижения.</p>
+<p>Используй конкуренцию как стимул для развития. Сравнивай свои сегодняшние результаты с предыдущими и постепенно повышай собственную планку.</p>
+<h3>Что тормозит твои деньги?</h3>
+<ul>
+<li><strong>Незавершённые дела.</strong> Быстро загораешься новой идеей, но бросаешь её, когда первоначальный интерес исчезает.</li>
+<li><strong>Страх поражения.</strong> Не пробуешь новое, потому что боишься оказаться недостаточно успешной.</li>
+<li><strong>Нетерпеливость.</strong> Отказываешься от перспективной возможности, если результат не появляется сразу.</li>
+<li><strong>Излишняя конфликтность.</strong> Тратишь энергию на споры вместо решения задач.</li>
+<li><strong>Отсутствие самостоятельности.</strong> Ждёшь разрешения, поддержки или инициативы со стороны других людей.</li>
+</ul>
+<h3>Денежные сферы и модели</h3>
+<p><strong>Предпринимательство и самостоятельная деятельность.</strong> Индивидуальные услуги, самозанятость, запуск небольших проектов, самостоятельная организация работы.</p>
+<p><strong>Спорт и активный образ жизни.</strong> Фитнес, персональные тренировки, спортивные мероприятия, танцевальные и оздоровительные направления при наличии подготовки.</p>
+<p><strong>Работа руками.</strong> Пошив одежды, изготовление изделий, ремонт, маникюр, макияж, парикмахерское искусство, работа с инструментами.</p>
+<p><strong>Автомобили и технические направления.</strong> Автосервис, автомобильные услуги, ремонт техники, работа с оборудованием.</p>
+<p><strong>Продажи и продвижение.</strong> Активное привлечение клиентов, презентация товаров, запуск новых предложений и организация мероприятий.</p>
+<p><strong>Медицина и силовые направления.</strong> Хирургия, деятельность, требующая решительности, физической активности и специальных профессиональных навыков.</p>
+<h4>Какие модели заработка стоит рассмотреть?</h4>
+<ul>
+<li>Самостоятельное оказание услуг с оплатой за конкретный результат.</li>
+<li>Индивидуальные заказы и небольшие проекты с понятными сроками.</li>
+<li>Запуск собственного продукта или услуги.</li>
+<li>Руководство отдельным проектом или направлением.</li>
+<li>Дополнительная оплачиваемая деятельность, в которой можно самостоятельно принимать решения.</li>
+</ul>
+<p>Необязательно создавать команду или открывать большой бизнес. Начать можно с одной услуги, которую ты способна выполнять самостоятельно.</p>
+<aside class="offer"><h3>А на чём могу зарабатывать именно я?</h3>
+<p>Теперь ты знаешь, какие качества твоего знака зодиака могут помочь тебе больше зарабатывать.</p>
+<p>Но наверняка заметила, что эти способности можно использовать в совершенно разных сферах деятельности.</p>
+<p>Как понять, какое направление подойдёт именно тебе? На какие знания и навыки стоит опираться? И с чего начать, если хочется получать дополнительный доход, но пока не хочется рисковать стабильностью?</p>
+<p>Для этого я создала астрологический практикум <strong>«На чём я ещё могу зарабатывать?»</strong>.</p>
+<p>С помощью простой пошаговой инструкции ты:</p>
+<ul>
+<li>Построишь свою натальную карту.</li>
+<li>Познакомишься со своими индивидуальными способностями.</li>
+<li>Узнаешь, какие знания и навыки уже можешь использовать для заработка.</li>
+<li>Подберёшь 2–3 возможных направления деятельности.</li>
+<li>Рассчитаешь, насколько выбранная идея соответствует твоим финансовым целям.</li>
+<li>Составишь план первых действий на семь дней.</li>
+</ul>
+<p>Не нужно разбираться в астрологии, увольняться или покупать очередное профессиональное обучение.</p>
+<p>Начни с изучения собственных возможностей.</p>
+<p class="price"><strong>Стоимость практикума — 990 ₽.</strong></p>
+<a class="cta" href="#praktikum"><strong>Хочу узнать, на чём могу зарабатывать именно я →</strong></a></aside>
+      <a class="back" href="#znaki">Выбрать другой знак</a></article></section><section id="telets" class="reading" aria-labelledby="telets-title">
+      <article><h2 class="sign-title" id="telets-title" tabindex="-1"><span aria-hidden="true" class="symbol">♉&#xFE0E;</span>Телец</h2>
+      <h3>Главный денежный код — материальная ценность, качество и выгода</h3>
+<p>Твоя сильная сторона — способность создавать качественный результат и постепенно превращать свои усилия в ощутимые достижения.</p>
+<p>Ты можешь хорошо чувствовать ценность вещей, оценивать их качество, замечать эстетические детали и понимать, за что человек готов платить.</p>
+<p>Твоим преимуществом может стать умение не торопиться, а последовательно совершенствовать продукт, услугу или собственное мастерство.</p>
+<p>Кроме того, ты способна договариваться, представлять преимущества своих предложений и находить практическую выгоду.</p>
+<h3>Что тормозит твои деньги?</h3>
+<ul>
+<li><strong>Привязанность к привычному.</strong> Продолжаешь действовать по старой схеме, даже если она больше не устраивает.</li>
+<li><strong>Медленный старт.</strong> Долго обдумываешь возможности и упускаешь подходящий момент.</li>
+<li><strong>Чрезмерное упрямство.</strong> Не рассматриваешь новые предложения и способы работы.</li>
+<li><strong>Экономия собственной энергии.</strong> Отказываешься прикладывать дополнительные усилия даже ради перспективного результата.</li>
+<li><strong>Крайности в отношении материальных благ.</strong> Чрезмерное накопительство или стремление к удовольствиям без учёта реальных возможностей.</li>
+</ul>
+<h3>Денежные сферы и модели</h3>
+<p><strong>Индустрия красоты.</strong> Косметология, уход за внешностью, эстетические услуги, косметика, салоны красоты.</p>
+<p><strong>Мода и оформление.</strong> Дизайн, подбор одежды, аксессуары, украшения, декор, оформление пространства.</p>
+<p><strong>Питание и ресторанная деятельность.</strong> Кулинария, кондитерское дело, изготовление продуктов, ресторанный сервис.</p>
+<p><strong>Здоровье и забота о теле.</strong> Массаж, фитнес, нутрициология, оздоровительные направления при наличии необходимой квалификации.</p>
+<p><strong>Финансовая сфера.</strong> Работа с материальными ценностями, оценка стоимости, финансовые и экономические направления при наличии компетенций.</p>
+<p><strong>Ремесло и производство.</strong> Создание предметов интерьера, текстильных изделий, керамики, украшений и других качественных товаров.</p>
+<h4>Какие модели заработка стоит рассмотреть?</h4>
+<ul>
+<li>Изготовление и продажа собственных изделий.</li>
+<li>Индивидуальные услуги в сфере красоты, комфорта и ухода.</li>
+<li>Продажа качественных товаров.</li>
+<li>Постепенное развитие небольшого собственного производства.</li>
+<li>Работа с постоянными клиентами, которые возвращаются благодаря качеству твоих услуг.</li>
+</ul>
+<p>Твоим преимуществом может стать не количество выполненных заказов, а ценность и качество каждого результата.</p>
+<aside class="offer"><h3>А на чём могу зарабатывать именно я?</h3>
+<p>Теперь ты знаешь, какие качества твоего знака зодиака могут помочь тебе больше зарабатывать.</p>
+<p>Но наверняка заметила, что эти способности можно использовать в совершенно разных сферах деятельности.</p>
+<p>Как понять, какое направление подойдёт именно тебе? На какие знания и навыки стоит опираться? И с чего начать, если хочется получать дополнительный доход, но пока не хочется рисковать стабильностью?</p>
+<p>Для этого я создала астрологический практикум <strong>«На чём я ещё могу зарабатывать?»</strong>.</p>
+<p>С помощью простой пошаговой инструкции ты:</p>
+<ul>
+<li>Построишь свою натальную карту.</li>
+<li>Познакомишься со своими индивидуальными способностями.</li>
+<li>Узнаешь, какие знания и навыки уже можешь использовать для заработка.</li>
+<li>Подберёшь 2–3 возможных направления деятельности.</li>
+<li>Рассчитаешь, насколько выбранная идея соответствует твоим финансовым целям.</li>
+<li>Составишь план первых действий на семь дней.</li>
+</ul>
+<p>Не нужно разбираться в астрологии, увольняться или покупать очередное профессиональное обучение.</p>
+<p>Начни с изучения собственных возможностей.</p>
+<p class="price"><strong>Стоимость практикума — 990 ₽.</strong></p>
+<a class="cta" href="#praktikum"><strong>Хочу узнать, на чём могу зарабатывать именно я →</strong></a></aside>
+      <a class="back" href="#znaki">Выбрать другой знак</a></article></section><section id="bliznetsy" class="reading" aria-labelledby="bliznetsy-title">
+      <article><h2 class="sign-title" id="bliznetsy-title" tabindex="-1"><span aria-hidden="true" class="symbol">♊&#xFE0E;</span>Близнецы</h2>
+      <h3>Главный денежный код — информация, связи и коммуникации</h3>
+<p>Твоя сильная сторона — способность быстро получать информацию, находить нужные сведения, устанавливать контакты и передавать знания другим людям.</p>
+<p>Ты можешь разобраться в новой теме, найти подходящего человека, сопоставить разные варианты и объяснить сложную информацию простыми словами.</p>
+<p>Тебе необязательно знать абсолютно всё. Иногда твоя ценность заключается именно в способности быстро найти необходимый ответ и сделать его доступным для окружающих.</p>
+<h3>Что тормозит твои деньги?</h3>
+<ul>
+<li><strong>Бесконечное обучение.</strong> Получаешь новые знания, но не успеваешь применять предыдущие.</li>
+<li><strong>Поверхностность.</strong> Знакомишься со множеством тем, но не формируешь достаточно уверенный навык.</li>
+<li><strong>Рассеянность.</strong> Берёшься за несколько задач одновременно и теряешь концентрацию.</li>
+<li><strong>Хаотичность.</strong> Постоянно меняешь направления, не получая завершённых результатов.</li>
+<li><strong>Бесполезные коммуникации.</strong> Тратишь много времени на разговоры, которые ни к чему не приводят.</li>
+</ul>
+<h3>Денежные сферы и модели</h3>
+<p><strong>Информация и средства массовой информации.</strong> Журналистика, копирайтинг, редактура, блогерство, создание контента.</p>
+<p><strong>Торговля.</strong> Розничные продажи, интернет-магазины, маркетплейсы, работа с покупателями, презентация товаров.</p>
+<p><strong>Образование.</strong> Преподавание, репетиторство, создание инструкций, информационных материалов и учебных пособий.</p>
+<p><strong>Логистика и транспорт.</strong> Доставка, организация перевозок, курьерская деятельность, диспетчерские услуги.</p>
+<p><strong>Туризм.</strong> Организация поездок, информационное сопровождение путешественников, подбор маршрутов.</p>
+<p><strong>Интернет и коммуникации.</strong> Создание сайтов, ведение социальных сетей, информационное сопровождение проектов, посреднические услуги.</p>
+<p><strong>Издательская и полиграфическая деятельность.</strong> Книги, ежедневники, блокноты, электронные материалы.</p>
+<h4>Какие модели заработка стоит рассмотреть?</h4>
+<ul>
+<li>Продажа информационных услуг.</li>
+<li>Создание текстов и контента на заказ.</li>
+<li>Посредническая деятельность и помощь в поиске необходимых предложений.</li>
+<li>Создание небольших образовательных материалов.</li>
+<li>Ведение нескольких проектов с понятным объёмом работы.</li>
+<li>Продажа товаров через интернет.</li>
+</ul>
+<p>Необязательно снова покупать обучение. Сначала посмотри, какие знания и навыки у тебя уже есть и кому они могут пригодиться.</p>
+<aside class="offer"><h3>А на чём могу зарабатывать именно я?</h3>
+<p>Теперь ты знаешь, какие качества твоего знака зодиака могут помочь тебе больше зарабатывать.</p>
+<p>Но наверняка заметила, что эти способности можно использовать в совершенно разных сферах деятельности.</p>
+<p>Как понять, какое направление подойдёт именно тебе? На какие знания и навыки стоит опираться? И с чего начать, если хочется получать дополнительный доход, но пока не хочется рисковать стабильностью?</p>
+<p>Для этого я создала астрологический практикум <strong>«На чём я ещё могу зарабатывать?»</strong>.</p>
+<p>С помощью простой пошаговой инструкции ты:</p>
+<ul>
+<li>Построишь свою натальную карту.</li>
+<li>Познакомишься со своими индивидуальными способностями.</li>
+<li>Узнаешь, какие знания и навыки уже можешь использовать для заработка.</li>
+<li>Подберёшь 2–3 возможных направления деятельности.</li>
+<li>Рассчитаешь, насколько выбранная идея соответствует твоим финансовым целям.</li>
+<li>Составишь план первых действий на семь дней.</li>
+</ul>
+<p>Не нужно разбираться в астрологии, увольняться или покупать очередное профессиональное обучение.</p>
+<p>Начни с изучения собственных возможностей.</p>
+<p class="price"><strong>Стоимость практикума — 990 ₽.</strong></p>
+<a class="cta" href="#praktikum"><strong>Хочу узнать, на чём могу зарабатывать именно я →</strong></a></aside>
+      <a class="back" href="#znaki">Выбрать другой знак</a></article></section><section id="rak" class="reading" aria-labelledby="rak-title">
+      <article><h2 class="sign-title" id="rak-title" tabindex="-1"><span aria-hidden="true" class="symbol">♋&#xFE0E;</span>Рак</h2>
+      <h3>Главный денежный код — забота, доверие и понимание потребностей</h3>
+<p>Твоя сильная сторона — способность чувствовать людей, замечать их потребности и создавать атмосферу, в которой им комфортно.</p>
+<p>Ты можешь понимать, чего человеку не хватает, проявлять внимание к деталям его жизни и создавать эмоциональные связи.</p>
+<p>Это качество может быть полезно там, где людям важен не только сам результат, но и то, как с ними взаимодействуют.</p>
+<p>Твоя способность заботиться, приспосабливаться к обстоятельствам и создавать комфорт может стать основой для востребованных услуг.</p>
+<h3>Что тормозит твои деньги?</h3>
+<ul>
+<li><strong>Страх перемен.</strong> Держишься за привычное, даже когда давно хочется большего.</li>
+<li><strong>Страх публичности.</strong> Не рассказываешь о своих способностях и остаёшься незаметной.</li>
+<li><strong>Чувствительность к критике.</strong> Отказываешься от возможностей после негативной реакции.</li>
+<li><strong>Чрезмерная забота.</strong> Много делаешь для других, забывая о собственных интересах.</li>
+<li><strong>Нерешительность.</strong> Сомневаешься в себе и долго откладываешь первый шаг.</li>
+</ul>
+<h3>Денежные сферы и модели</h3>
+<p><strong>Питание и гостеприимство.</strong> Кулинария, кондитерское дело, семейные кафе, организация питания, гостиничный сервис.</p>
+<p><strong>Семья и дети.</strong> Воспитание, детские развивающие занятия, организация семейного досуга, детские товары.</p>
+<p><strong>Материнство.</strong> Товары и услуги для беременных женщин и родителей, информационные и организационные проекты при наличии необходимой компетенции.</p>
+<p><strong>Недвижимость и домашнее пространство.</strong> Работа с жилыми помещениями, интерьерный текстиль, оформление дома, недвижимость.</p>
+<p><strong>Бытовые услуги.</strong> Клининг, организация пространства, домашний сервис, создание уюта.</p>
+<p><strong>Домашние животные.</strong> Уход, товары и услуги для владельцев животных.</p>
+<p><strong>Психология и семейные направления.</strong> Психологическое консультирование, работа с семейными отношениями при наличии профессиональной подготовки.</p>
+<h4>Какие модели заработка стоит рассмотреть?</h4>
+<ul>
+<li>Индивидуальные услуги с персональным подходом.</li>
+<li>Изготовление товаров для дома и семьи.</li>
+<li>Небольшой семейный проект.</li>
+<li>Дополнительная деятельность из дома.</li>
+<li>Работа с постоянными клиентами и повторными заказами.</li>
+<li>Оказание услуг через рекомендации и доверительные отношения.</li>
+</ul>
+<p>Возможно, люди уже обращаются к тебе за тем, что ты могла бы превратить в самостоятельную услугу.</p>
+<aside class="offer"><h3>А на чём могу зарабатывать именно я?</h3>
+<p>Теперь ты знаешь, какие качества твоего знака зодиака могут помочь тебе больше зарабатывать.</p>
+<p>Но наверняка заметила, что эти способности можно использовать в совершенно разных сферах деятельности.</p>
+<p>Как понять, какое направление подойдёт именно тебе? На какие знания и навыки стоит опираться? И с чего начать, если хочется получать дополнительный доход, но пока не хочется рисковать стабильностью?</p>
+<p>Для этого я создала астрологический практикум <strong>«На чём я ещё могу зарабатывать?»</strong>.</p>
+<p>С помощью простой пошаговой инструкции ты:</p>
+<ul>
+<li>Построишь свою натальную карту.</li>
+<li>Познакомишься со своими индивидуальными способностями.</li>
+<li>Узнаешь, какие знания и навыки уже можешь использовать для заработка.</li>
+<li>Подберёшь 2–3 возможных направления деятельности.</li>
+<li>Рассчитаешь, насколько выбранная идея соответствует твоим финансовым целям.</li>
+<li>Составишь план первых действий на семь дней.</li>
+</ul>
+<p>Не нужно разбираться в астрологии, увольняться или покупать очередное профессиональное обучение.</p>
+<p>Начни с изучения собственных возможностей.</p>
+<p class="price"><strong>Стоимость практикума — 990 ₽.</strong></p>
+<a class="cta" href="#praktikum"><strong>Хочу узнать, на чём могу зарабатывать именно я →</strong></a></aside>
+      <a class="back" href="#znaki">Выбрать другой знак</a></article></section><section id="lev" class="reading" aria-labelledby="lev-title">
+      <article><h2 class="sign-title" id="lev-title" tabindex="-1"><span aria-hidden="true" class="symbol">♌&#xFE0E;</span>Лев</h2>
+      <h3>Главный денежный код — индивидуальность, творчество и признание</h3>
+<p>Твоя сильная сторона — способность создавать что-то своё, выделяться среди окружающих и привносить индивидуальность в привычные вещи.</p>
+<p>Ты можешь не просто выполнять работу, а превращать её в результат, который запоминается.</p>
+<p>Для тебя особенно важно не скрывать собственные способности, позволять себе проявляться и показывать то, что создаёшь.</p>
+<p>Твоим преимуществом может стать собственный стиль, творческий подход, оригинальная идея или яркая подача.</p>
+<h3>Что тормозит твои деньги?</h3>
+<ul>
+<li><strong>Страх осуждения.</strong> Боишься показать результат, чтобы не стать объектом критики.</li>
+<li><strong>Ожидание признания.</strong> Ждёшь, пока окружающие сами заметят твои способности.</li>
+<li><strong>Показушность.</strong> Стремишься произвести впечатление вместо создания действительно ценного результата.</li>
+<li><strong>Чрезмерная гордость.</strong> Отказываешься начинать с небольших возможностей.</li>
+<li><strong>Обесценивание себя.</strong> Отодвигаешь собственные желания и таланты ради интересов других людей.</li>
+</ul>
+<h3>Денежные сферы и модели</h3>
+<p><strong>Творчество и искусство.</strong> Авторские изделия, художественные проекты, фотография, дизайн, декоративное искусство.</p>
+<p><strong>Сцена и развлечения.</strong> Актёрская деятельность, выступления, ведущие мероприятий, анимация, организация праздников.</p>
+<p><strong>Реклама и маркетинг.</strong> Создание рекламных материалов, продвижение продуктов, творческие концепции, презентации.</p>
+<p><strong>Личный бренд.</strong> Блогерство, авторский контент, публичная деятельность, создание собственных продуктов.</p>
+<p><strong>Продюсирование.</strong> Организация творческих проектов, развитие авторов, создание развлекательных программ.</p>
+<p><strong>Ювелирная деятельность.</strong> Украшения, аксессуары, авторские декоративные изделия.</p>
+<p><strong>Детское творчество.</strong> Мастер-классы, развлекательные и творческие занятия для детей при наличии соответствующих навыков.</p>
+<h4>Какие модели заработка стоит рассмотреть?</h4>
+<ul>
+<li>Создание собственных авторских продуктов.</li>
+<li>Индивидуальные творческие заказы.</li>
+<li>Продажа услуг через демонстрацию своих работ.</li>
+<li>Проведение мастер-классов.</li>
+<li>Монетизация профессионального блога или личного бренда.</li>
+<li>Организация творческих проектов.</li>
+</ul>
+<p>Тебе необязательно становиться знаменитой. Достаточно, чтобы люди, которым нужны твои способности, знали о них.</p>
+<aside class="offer"><h3>А на чём могу зарабатывать именно я?</h3>
+<p>Теперь ты знаешь, какие качества твоего знака зодиака могут помочь тебе больше зарабатывать.</p>
+<p>Но наверняка заметила, что эти способности можно использовать в совершенно разных сферах деятельности.</p>
+<p>Как понять, какое направление подойдёт именно тебе? На какие знания и навыки стоит опираться? И с чего начать, если хочется получать дополнительный доход, но пока не хочется рисковать стабильностью?</p>
+<p>Для этого я создала астрологический практикум <strong>«На чём я ещё могу зарабатывать?»</strong>.</p>
+<p>С помощью простой пошаговой инструкции ты:</p>
+<ul>
+<li>Построишь свою натальную карту.</li>
+<li>Познакомишься со своими индивидуальными способностями.</li>
+<li>Узнаешь, какие знания и навыки уже можешь использовать для заработка.</li>
+<li>Подберёшь 2–3 возможных направления деятельности.</li>
+<li>Рассчитаешь, насколько выбранная идея соответствует твоим финансовым целям.</li>
+<li>Составишь план первых действий на семь дней.</li>
+</ul>
+<p>Не нужно разбираться в астрологии, увольняться или покупать очередное профессиональное обучение.</p>
+<p>Начни с изучения собственных возможностей.</p>
+<p class="price"><strong>Стоимость практикума — 990 ₽.</strong></p>
+<a class="cta" href="#praktikum"><strong>Хочу узнать, на чём могу зарабатывать именно я →</strong></a></aside>
+      <a class="back" href="#znaki">Выбрать другой знак</a></article></section><section id="deva" class="reading" aria-labelledby="deva-title">
+      <article><h2 class="sign-title" id="deva-title" tabindex="-1"><span aria-hidden="true" class="symbol">♍&#xFE0E;</span>Дева</h2>
+      <h3>Главный денежный код — практическая польза, качество и мастерство</h3>
+<p>Твоя сильная сторона — способность замечать ошибки, совершенствовать существующие процессы и делать сложные вещи простыми, удобными и полезными.</p>
+<p>Ты можешь видеть детали, которые другие пропускают, находить недостатки и превращать хаотичный процесс в понятную последовательность действий.</p>
+<p>Твоя ценность может заключаться в том, что благодаря тебе окружающие экономят время, избегают ошибок и получают более качественный результат.</p>
+<h3>Что тормозит твои деньги?</h3>
+<ul>
+<li><strong>Перфекционизм.</strong> Продолжаешь улучшать работу, когда она уже достаточно качественная.</li>
+<li><strong>Чрезмерная критичность.</strong> Замечаешь свои недостатки, но не признаёшь достижения.</li>
+<li><strong>Бесконечная подготовка.</strong> Считаешь, что пока недостаточно хорошо обучена.</li>
+<li><strong>Зацикленность на деталях.</strong> Упускаешь более важные задачи.</li>
+<li><strong>Привязанность к привычной рутине.</strong> Не замечаешь возможностей применить свои навыки в других обстоятельствах.</li>
+</ul>
+<h3>Денежные сферы и модели</h3>
+<p><strong>Медицина и здоровье.</strong> Медицинские направления, оздоровление, профилактика, уход за здоровьем в пределах профессиональной квалификации.</p>
+<p><strong>Диетология и питание.</strong> Диетология, нутрициология, здоровый образ жизни при наличии необходимой подготовки.</p>
+<p><strong>Сфера услуг и обслуживания.</strong> Клиентский сервис, администрирование, помощь в организации рабочих процессов.</p>
+<p><strong>Работа с информацией.</strong> Редактура, корректура, инструкции, систематизация документов, проверка материалов.</p>
+<p><strong>Контроль качества.</strong> Проверка результатов, поиск ошибок, совершенствование рабочих процессов.</p>
+<p><strong>Ветеринария и домашние животные.</strong> Уход, товары для животных, ветеринарная деятельность при наличии соответствующего образования.</p>
+<p><strong>Быт и хозяйство.</strong> Организация пространства, ремонт вещей, полезные изделия и практические услуги.</p>
+<p><strong>Мелкая розница и транспортные услуги.</strong> Учёт товаров, организация заказов, сопровождение перевозок.</p>
+<h4>Какие модели заработка стоит рассмотреть?</h4>
+<ul>
+<li>Оказание практических услуг с измеримым результатом.</li>
+<li>Создание инструкций, шаблонов и полезных материалов.</li>
+<li>Проверка и улучшение существующих продуктов.</li>
+<li>Дополнительная оплачиваемая деятельность на основе профессиональных навыков.</li>
+<li>Специализированный сервис для частных клиентов или небольших компаний.</li>
+<li>Постепенное повышение стоимости услуг за счёт развития мастерства.</li>
+</ul>
+<p>Тебе необязательно работать больше. Возможно, стоит научиться получать достойную оплату за ту конкретную пользу, которую ты уже приносишь.</p>
+<aside class="offer"><h3>А на чём могу зарабатывать именно я?</h3>
+<p>Теперь ты знаешь, какие качества твоего знака зодиака могут помочь тебе больше зарабатывать.</p>
+<p>Но наверняка заметила, что эти способности можно использовать в совершенно разных сферах деятельности.</p>
+<p>Как понять, какое направление подойдёт именно тебе? На какие знания и навыки стоит опираться? И с чего начать, если хочется получать дополнительный доход, но пока не хочется рисковать стабильностью?</p>
+<p>Для этого я создала астрологический практикум <strong>«На чём я ещё могу зарабатывать?»</strong>.</p>
+<p>С помощью простой пошаговой инструкции ты:</p>
+<ul>
+<li>Построишь свою натальную карту.</li>
+<li>Познакомишься со своими индивидуальными способностями.</li>
+<li>Узнаешь, какие знания и навыки уже можешь использовать для заработка.</li>
+<li>Подберёшь 2–3 возможных направления деятельности.</li>
+<li>Рассчитаешь, насколько выбранная идея соответствует твоим финансовым целям.</li>
+<li>Составишь план первых действий на семь дней.</li>
+</ul>
+<p>Не нужно разбираться в астрологии, увольняться или покупать очередное профессиональное обучение.</p>
+<p>Начни с изучения собственных возможностей.</p>
+<p class="price"><strong>Стоимость практикума — 990 ₽.</strong></p>
+<a class="cta" href="#praktikum"><strong>Хочу узнать, на чём могу зарабатывать именно я →</strong></a></aside>
+      <a class="back" href="#znaki">Выбрать другой знак</a></article></section><section id="vesy" class="reading" aria-labelledby="vesy-title">
+      <article><h2 class="sign-title" id="vesy-title" tabindex="-1"><span aria-hidden="true" class="symbol">♎&#xFE0E;</span>Весы</h2>
+      <h3>Главный денежный код — сотрудничество, дипломатия и эстетика</h3>
+<p>Твоя сильная сторона — способность устанавливать связи между людьми, учитывать разные интересы и находить решения, которые устраивают обе стороны.</p>
+<p>Ты можешь создавать атмосферу для комфортного сотрудничества, грамотно представлять предложения, договариваться и замечать красоту там, где другие её не видят.</p>
+<p>Твои способности могут раскрываться как в работе с людьми, так и в создании эстетически привлекательных результатов.</p>
+<p>Важно помнить: в любой договорённости твои собственные интересы имеют такую же ценность, как интересы партнёра.</p>
+<h3>Что тормозит твои деньги?</h3>
+<ul>
+<li><strong>Нерешительность.</strong> Долго выбираешь между возможностями и откладываешь решение.</li>
+<li><strong>Зависимость от чужого мнения.</strong> Не начинаешь действовать без одобрения окружающих.</li>
+<li><strong>Чрезмерная уступчивость.</strong> Соглашаешься на условия, которые тебя не устраивают.</li>
+<li><strong>Страх конфликта.</strong> Избегаешь разговоров об оплате и собственных интересах.</li>
+<li><strong>Нарушение баланса.</strong> Отдаёшь больше времени и усилий, чем получаешь взамен.</li>
+</ul>
+<h3>Денежные сферы и модели</h3>
+<p><strong>Юриспруденция.</strong> Правовое сопровождение, договорная деятельность, урегулирование споров при наличии необходимых компетенций.</p>
+<p><strong>Консультирование.</strong> Помощь в выборе решений, подборе вариантов, сопровождение клиентов в пределах собственной квалификации.</p>
+<p><strong>Посредничество.</strong> Переговоры, организация сотрудничества, торговое представительство, координация интересов разных сторон.</p>
+<p><strong>Мода и стиль.</strong> Подбор гардероба, создание образов, стилистика, модельная деятельность.</p>
+<p><strong>Искусство и дизайн.</strong> Оформление интерьеров, визуальный дизайн, декор, художественное оформление.</p>
+<p><strong>Организация мероприятий.</strong> Свадьбы, выставки, культурные события, оформление торжеств.</p>
+<p><strong>Общественная и партнёрская деятельность.</strong> Совместные проекты, работа с клиентами, развитие профессиональных связей.</p>
+<h4>Какие модели заработка стоит рассмотреть?</h4>
+<ul>
+<li>Индивидуальные консультации и услуги в освоенной сфере.</li>
+<li>Сотрудничество с другими специалистами.</li>
+<li>Посреднические услуги с заранее согласованной оплатой.</li>
+<li>Создание эстетических продуктов на заказ.</li>
+<li>Партнёрские проекты с распределением обязанностей и вознаграждения.</li>
+<li>Работа с клиентами через рекомендации и профессиональные знакомства.</li>
+</ul>
+<p>В твоём случае особенно важно не просто находить выгодные возможности для других людей, но и учитывать собственную выгоду.</p>
+<aside class="offer"><h3>А на чём могу зарабатывать именно я?</h3>
+<p>Теперь ты знаешь, какие качества твоего знака зодиака могут помочь тебе больше зарабатывать.</p>
+<p>Но наверняка заметила, что эти способности можно использовать в совершенно разных сферах деятельности.</p>
+<p>Как понять, какое направление подойдёт именно тебе? На какие знания и навыки стоит опираться? И с чего начать, если хочется получать дополнительный доход, но пока не хочется рисковать стабильностью?</p>
+<p>Для этого я создала астрологический практикум <strong>«На чём я ещё могу зарабатывать?»</strong>.</p>
+<p>С помощью простой пошаговой инструкции ты:</p>
+<ul>
+<li>Построишь свою натальную карту.</li>
+<li>Познакомишься со своими индивидуальными способностями.</li>
+<li>Узнаешь, какие знания и навыки уже можешь использовать для заработка.</li>
+<li>Подберёшь 2–3 возможных направления деятельности.</li>
+<li>Рассчитаешь, насколько выбранная идея соответствует твоим финансовым целям.</li>
+<li>Составишь план первых действий на семь дней.</li>
+</ul>
+<p>Не нужно разбираться в астрологии, увольняться или покупать очередное профессиональное обучение.</p>
+<p>Начни с изучения собственных возможностей.</p>
+<p class="price"><strong>Стоимость практикума — 990 ₽.</strong></p>
+<a class="cta" href="#praktikum"><strong>Хочу узнать, на чём могу зарабатывать именно я →</strong></a></aside>
+      <a class="back" href="#znaki">Выбрать другой знак</a></article></section><section id="skorpion" class="reading" aria-labelledby="skorpion-title">
+      <article><h2 class="sign-title" id="skorpion-title" tabindex="-1"><span aria-hidden="true" class="symbol">♏&#xFE0E;</span>Скорпион</h2>
+      <h3>Главный денежный код — глубина, преобразование и управление ресурсами</h3>
+<p>Твоя сильная сторона — способность действовать в сложных обстоятельствах, глубоко погружаться в проблему и находить способы изменить ситуацию.</p>
+<p>Там, где другие видят препятствие, ты можешь увидеть возможность для преобразования, развития и получения нового опыта.</p>
+<p>Ты способна исследовать скрытые причины событий, управлять сложными процессами и объединять ресурсы разных людей.</p>
+<p>Особую ценность может представлять твоё умение работать с задачами, которые требуют выдержки, концентрации и глубокого погружения.</p>
+<h3>Что тормозит твои деньги?</h3>
+<ul>
+<li><strong>Чрезмерный контроль.</strong> Пытаешься управлять каждой мелочью и не используешь доступную помощь.</li>
+<li><strong>Привычка жить в напряжении.</strong> Начинаешь активно действовать только тогда, когда ситуация становится критической.</li>
+<li><strong>Категоричность.</strong> Не рассматриваешь промежуточные варианты между большим успехом и полным отказом.</li>
+<li><strong>Манипуляции.</strong> Пытаешься получить желаемое через давление, разрушая доверие окружающих.</li>
+<li><strong>Бесконечная борьба.</strong> Тратишь ресурсы на противостояние, которое не приближает тебя к цели.</li>
+<li><strong>Завышенные требования.</strong> Не замечаешь перспективных возможностей, поскольку считаешь их недостаточно масштабными.</li>
+</ul>
+<h3>Денежные сферы и модели</h3>
+<p><strong>Психология и работа с внутренними изменениями.</strong> Психологическое консультирование, психотерапия, работа с кризисами и сложными жизненными ситуациями при наличии соответствующей квалификации.</p>
+<p><strong>Медицина и преобразование внешности.</strong> Хирургия, косметология, психиатрия, татуировка, перманентный макияж.</p>
+<p><strong>Финансы и управление ресурсами.</strong> Банковская деятельность, страхование, финансовая аналитика, исследование финансовых рисков.</p>
+<p><strong>Антикризисная деятельность.</strong> Анализ проблем, восстановление нарушенных процессов, поиск решений для сложных ситуаций, антикризисное управление.</p>
+<p><strong>Исследовательская деятельность.</strong> Расследования, криминалистика, глубокий анализ информации, выявление причин ошибок.</p>
+<p><strong>Эзотерика.</strong> Астрологические и другие эзотерические практики как сфера символического исследования и интереса к скрытым процессам.</p>
+<p><strong>Спорт и экстремальные направления.</strong> Деятельность, требующая концентрации, выносливости и способности действовать в условиях высокой нагрузки.</p>
+<h4>Какие модели заработка стоит рассмотреть?</h4>
+<ul>
+<li>Индивидуальная экспертная работа со сложными запросами.</li>
+<li>Оплата за исследование и решение конкретной проблемы.</li>
+<li>Управление ресурсами и координация сложных проектов.</li>
+<li>Консультационные услуги в пределах профессиональной компетенции.</li>
+<li>Создание специализированных продуктов для решения узких, значимых задач.</li>
+<li>Участие в проектах, где необходимо восстановить, улучшить или преобразовать существующий процесс.</li>
+</ul>
+<p>Твоя ценность может заключаться не в количестве выполненных задач, а в сложности проблемы, которую ты способна решить.</p>
+<aside class="offer"><h3>А на чём могу зарабатывать именно я?</h3>
+<p>Теперь ты знаешь, какие качества твоего знака зодиака могут помочь тебе больше зарабатывать.</p>
+<p>Но наверняка заметила, что эти способности можно использовать в совершенно разных сферах деятельности.</p>
+<p>Как понять, какое направление подойдёт именно тебе? На какие знания и навыки стоит опираться? И с чего начать, если хочется получать дополнительный доход, но пока не хочется рисковать стабильностью?</p>
+<p>Для этого я создала астрологический практикум <strong>«На чём я ещё могу зарабатывать?»</strong>.</p>
+<p>С помощью простой пошаговой инструкции ты:</p>
+<ul>
+<li>Построишь свою натальную карту.</li>
+<li>Познакомишься со своими индивидуальными способностями.</li>
+<li>Узнаешь, какие знания и навыки уже можешь использовать для заработка.</li>
+<li>Подберёшь 2–3 возможных направления деятельности.</li>
+<li>Рассчитаешь, насколько выбранная идея соответствует твоим финансовым целям.</li>
+<li>Составишь план первых действий на семь дней.</li>
+</ul>
+<p>Не нужно разбираться в астрологии, увольняться или покупать очередное профессиональное обучение.</p>
+<p>Начни с изучения собственных возможностей.</p>
+<p class="price"><strong>Стоимость практикума — 990 ₽.</strong></p>
+<a class="cta" href="#praktikum"><strong>Хочу узнать, на чём могу зарабатывать именно я →</strong></a></aside>
+      <a class="back" href="#znaki">Выбрать другой знак</a></article></section><section id="strelets" class="reading" aria-labelledby="strelets-title">
+      <article><h2 class="sign-title" id="strelets-title" tabindex="-1"><span aria-hidden="true" class="symbol">♐&#xFE0E;</span>Стрелец</h2>
+      <h3>Главный денежный код — экспертность, масштаб и передача опыта</h3>
+<p>Твоя сильная сторона — способность видеть широкую перспективу, формировать собственное понимание происходящего и передавать накопленный опыт другим людям.</p>
+<p>Ты можешь не просто давать информацию, а объяснять, как она связана с общей картиной и почему определённые действия приводят к конкретным результатам.</p>
+<p>Тебе может быть интересно расширять собственные возможности, повышать уровень компетентности, формировать профессиональную репутацию и становиться авторитетом в выбранной сфере.</p>
+<h3>Что тормозит твои деньги?</h3>
+<ul>
+<li><strong>Пустые обещания.</strong> Говоришь о масштабных результатах, не имея достаточного опыта.</li>
+<li><strong>Погоня за статусом.</strong> Стремишься выглядеть экспертом вместо развития реального мастерства.</li>
+<li><strong>Отсутствие конкретики.</strong> Строишь большие планы, но не определяешь первые действия.</li>
+<li><strong>Непрошеные советы.</strong> Передаёшь опыт людям, которым он в данный момент не нужен.</li>
+<li><strong>Ограниченность взглядов.</strong> Перестаёшь развиваться и рассматривать новые возможности.</li>
+</ul>
+<h3>Денежные сферы и модели</h3>
+<p><strong>Образование и наставничество.</strong> Преподавание, обучение взрослых, передача профессионального опыта, наставнические программы.</p>
+<p><strong>Экспертная деятельность.</strong> Консультации, выступления, специализированные публикации, профессиональные сообщества.</p>
+<p><strong>Журналистика и издательское дело.</strong> Написание книг, статей, экспертных материалов, работа в средствах массовой информации.</p>
+<p><strong>Реклама и маркетинг.</strong> Продвижение идей, формирование экспертной репутации, развитие личных брендов.</p>
+<p><strong>Международная деятельность.</strong> Импорт, экспорт, международное сотрудничество, работа с зарубежными проектами.</p>
+<p><strong>Юриспруденция.</strong> Адвокатская, нотариальная и правовая деятельность при наличии обязательной квалификации.</p>
+<p><strong>Философия, культура и религия.</strong> Образовательные и культурные проекты, изучение мировоззрений, распространение знаний.</p>
+<h4>Какие модели заработка стоит рассмотреть?</h4>
+<ul>
+<li>Индивидуальное наставничество в освоенной сфере.</li>
+<li>Создание образовательных продуктов.</li>
+<li>Продажа практических руководств и авторских материалов.</li>
+<li>Проведение лекций, мастер-классов и тематических встреч.</li>
+<li>Развитие экспертного блога.</li>
+<li>Сотрудничество с образовательными и международными проектами.</li>
+</ul>
+<p>Твой многолетний опыт может иметь особую ценность для людей, которым только предстоит пройти тот путь, который ты уже прошла.</p>
+<aside class="offer"><h3>А на чём могу зарабатывать именно я?</h3>
+<p>Теперь ты знаешь, какие качества твоего знака зодиака могут помочь тебе больше зарабатывать.</p>
+<p>Но наверняка заметила, что эти способности можно использовать в совершенно разных сферах деятельности.</p>
+<p>Как понять, какое направление подойдёт именно тебе? На какие знания и навыки стоит опираться? И с чего начать, если хочется получать дополнительный доход, но пока не хочется рисковать стабильностью?</p>
+<p>Для этого я создала астрологический практикум <strong>«На чём я ещё могу зарабатывать?»</strong>.</p>
+<p>С помощью простой пошаговой инструкции ты:</p>
+<ul>
+<li>Построишь свою натальную карту.</li>
+<li>Познакомишься со своими индивидуальными способностями.</li>
+<li>Узнаешь, какие знания и навыки уже можешь использовать для заработка.</li>
+<li>Подберёшь 2–3 возможных направления деятельности.</li>
+<li>Рассчитаешь, насколько выбранная идея соответствует твоим финансовым целям.</li>
+<li>Составишь план первых действий на семь дней.</li>
+</ul>
+<p>Не нужно разбираться в астрологии, увольняться или покупать очередное профессиональное обучение.</p>
+<p>Начни с изучения собственных возможностей.</p>
+<p class="price"><strong>Стоимость практикума — 990 ₽.</strong></p>
+<a class="cta" href="#praktikum"><strong>Хочу узнать, на чём могу зарабатывать именно я →</strong></a></aside>
+      <a class="back" href="#znaki">Выбрать другой знак</a></article></section><section id="kozerog" class="reading" aria-labelledby="kozerog-title">
+      <article><h2 class="sign-title" id="kozerog-title" tabindex="-1"><span aria-hidden="true" class="symbol">♑&#xFE0E;</span>Козерог</h2>
+      <h3>Главный денежный код — система, ответственность и профессиональные достижения</h3>
+<p>Твоя сильная сторона — способность создавать структуру, организовывать процессы и последовательно двигаться к поставленной цели.</p>
+<p>Ты можешь видеть перспективу, распределять задачи, устанавливать сроки и превращать отдельные действия в работающую систему.</p>
+<p>Для тебя могут быть особенно значимы профессиональное развитие, репутация, достижения и возможность постепенно повышать уровень своей ответственности.</p>
+<p>Но важно, чтобы вместе с количеством обязанностей росло и вознаграждение за твой труд.</p>
+<h3>Что тормозит твои деньги?</h3>
+<ul>
+<li><strong>Работа без пересмотра оплаты.</strong> Берёшь дополнительные обязанности, не обсуждая вознаграждение.</li>
+<li><strong>Чрезмерная строгость к себе.</strong> Считаешь, что должна сделать ещё больше, прежде чем претендовать на новый уровень дохода.</li>
+<li><strong>Жёсткость мышления.</strong> Не рассматриваешь альтернативные способы профессионального развития.</li>
+<li><strong>Избыточный контроль.</strong> Тратишь силы на управление каждой мелочью.</li>
+<li><strong>Отсутствие собственной стратегии.</strong> Много работаешь, но не планируешь личный профессиональный и финансовый рост.</li>
+<li><strong>Перегрузка.</strong> Направляешь все ресурсы на выполнение текущих обязанностей, не оставляя времени для новых возможностей.</li>
+</ul>
+<h3>Денежные сферы и модели</h3>
+<p><strong>Управление и администрирование.</strong> Руководящие должности, управление подразделениями, координация проектов, административная деятельность.</p>
+<p><strong>Строительство и архитектура.</strong> Проектирование, организация строительных работ, управление подрядчиками, строительные и инженерные направления.</p>
+<p><strong>Недвижимость.</strong> Управление объектами, организационное сопровождение сделок, эксплуатация недвижимости.</p>
+<p><strong>Документация и регламенты.</strong> Делопроизводство, составление инструкций, договорная работа, систематизация документов.</p>
+<p><strong>Государственные и правовые структуры.</strong> Государственная служба, административное управление, правоведение.</p>
+<p><strong>История и антиквариат.</strong> Работа с архивами, историческими материалами, антикварными предметами, сохранение культурного наследия.</p>
+<p><strong>Организация рабочих процессов.</strong> Планирование, распределение ресурсов, разработка систем управления и контроля.</p>
+<h4>Какие модели заработка стоит рассмотреть?</h4>
+<ul>
+<li>Карьерный рост и повышение оплаты за профессиональные достижения.</li>
+<li>Дополнительное административное сопровождение небольших проектов.</li>
+<li>Создание рабочих инструкций, регламентов и организационных систем.</li>
+<li>Управление отдельным проектом с оплатой за ответственность и результат.</li>
+<li>Долгосрочные договоры на оказание специализированных услуг.</li>
+<li>Постепенное развитие собственного дела на основе накопленного профессионального опыта.</li>
+</ul>
+<p>Тебе не обязательно начинать новую профессию. Возможно, первый шаг к увеличению дохода связан с более эффективным использованием опыта и компетенций, которыми ты уже обладаешь.</p>
+<aside class="offer"><h3>А на чём могу зарабатывать именно я?</h3>
+<p>Теперь ты знаешь, какие качества твоего знака зодиака могут помочь тебе больше зарабатывать.</p>
+<p>Но наверняка заметила, что эти способности можно использовать в совершенно разных сферах деятельности.</p>
+<p>Как понять, какое направление подойдёт именно тебе? На какие знания и навыки стоит опираться? И с чего начать, если хочется получать дополнительный доход, но пока не хочется рисковать стабильностью?</p>
+<p>Для этого я создала астрологический практикум <strong>«На чём я ещё могу зарабатывать?»</strong>.</p>
+<p>С помощью простой пошаговой инструкции ты:</p>
+<ul>
+<li>Построишь свою натальную карту.</li>
+<li>Познакомишься со своими индивидуальными способностями.</li>
+<li>Узнаешь, какие знания и навыки уже можешь использовать для заработка.</li>
+<li>Подберёшь 2–3 возможных направления деятельности.</li>
+<li>Рассчитаешь, насколько выбранная идея соответствует твоим финансовым целям.</li>
+<li>Составишь план первых действий на семь дней.</li>
+</ul>
+<p>Не нужно разбираться в астрологии, увольняться или покупать очередное профессиональное обучение.</p>
+<p>Начни с изучения собственных возможностей.</p>
+<p class="price"><strong>Стоимость практикума — 990 ₽.</strong></p>
+<a class="cta" href="#praktikum"><strong>Хочу узнать, на чём могу зарабатывать именно я →</strong></a></aside>
+      <a class="back" href="#znaki">Выбрать другой знак</a></article></section><section id="vodoley" class="reading" aria-labelledby="vodoley-title">
+      <article><h2 class="sign-title" id="vodoley-title" tabindex="-1"><span aria-hidden="true" class="symbol">♒&#xFE0E;</span>Водолей</h2>
+      <h3>Главный денежный код — инновации, оригинальность и коллективные возможности</h3>
+<p>Твоя сильная сторона — способность замечать новые возможности, генерировать необычные идеи и находить альтернативные способы решения привычных задач.</p>
+<p>Ты можешь использовать современные технологии, совершенствовать существующие процессы и объединять людей вокруг общей идеи.</p>
+<p>Твоя оригинальность приобретает особую ценность, когда помогает окружающим экономить время, получать новые результаты или пользоваться более удобными решениями.</p>
+<h3>Что тормозит твои деньги?</h3>
+<ul>
+<li><strong>Идеи без реализации.</strong> Придумываешь новые проекты, но оставляешь их на уровне планов.</li>
+<li><strong>Протест ради протеста.</strong> Отказываешься от работающих способов только потому, что они кажутся слишком обычными.</li>
+<li><strong>Зависимость от общественного мнения.</strong> Боишься показать свои нестандартные идеи.</li>
+<li><strong>Нетерпимость к ограничениям.</strong> Бросаешь перспективные проекты из-за необходимости соблюдать определённые условия.</li>
+<li><strong>Отсутствие конкретного результата.</strong> Увлекаешься новизной, но не учитываешь практическую пользу идеи.</li>
+</ul>
+<h3>Денежные сферы и модели</h3>
+<p><strong>Информационные технологии.</strong> Программирование, разработка сайтов, создание приложений, автоматизация процессов.</p>
+<p><strong>Цифровые продукты.</strong> Онлайн-сервисы, чат-боты, электронные шаблоны, цифровые инструменты.</p>
+<p><strong>Наука и исследования.</strong> Математика, научная деятельность, технические разработки, исследовательские проекты.</p>
+<p><strong>Инженерия и высокие технологии.</strong> Электроника, авиация, современные технические решения.</p>
+<p><strong>Астрология и эзотерические системы.</strong> Астрология, нумерология и другие символические системы.</p>
+<p><strong>Социальные и коллективные проекты.</strong> Организация сообществ, общественные движения, волонтёрские и социальные инициативы.</p>
+<p><strong>Интернет-профессии.</strong> Блогерство, онлайн-проекты, цифровой маркетинг, управление интернет-сообществами.</p>
+<p><strong>Мода и современные творческие направления.</strong> Нестандартный дизайн, новые форматы творчества и публичного самовыражения.</p>
+<h4>Какие модели заработка стоит рассмотреть?</h4>
+<ul>
+<li>Создание цифровых продуктов и инструментов.</li>
+<li>Оказание услуг по автоматизации и улучшению процессов.</li>
+<li>Участие в коллективных проектах с согласованным вознаграждением.</li>
+<li>Разработка новых форматов существующих услуг.</li>
+<li>Организация онлайн-сообществ и интернет-проектов.</li>
+<li>Продажа оригинальных решений конкретных задач.</li>
+</ul>
+<p>Необычность сама по себе ещё не делает идею прибыльной. Важно понимать, какую реальную проблему она помогает решить.</p>
+<aside class="offer"><h3>А на чём могу зарабатывать именно я?</h3>
+<p>Теперь ты знаешь, какие качества твоего знака зодиака могут помочь тебе больше зарабатывать.</p>
+<p>Но наверняка заметила, что эти способности можно использовать в совершенно разных сферах деятельности.</p>
+<p>Как понять, какое направление подойдёт именно тебе? На какие знания и навыки стоит опираться? И с чего начать, если хочется получать дополнительный доход, но пока не хочется рисковать стабильностью?</p>
+<p>Для этого я создала астрологический практикум <strong>«На чём я ещё могу зарабатывать?»</strong>.</p>
+<p>С помощью простой пошаговой инструкции ты:</p>
+<ul>
+<li>Построишь свою натальную карту.</li>
+<li>Познакомишься со своими индивидуальными способностями.</li>
+<li>Узнаешь, какие знания и навыки уже можешь использовать для заработка.</li>
+<li>Подберёшь 2–3 возможных направления деятельности.</li>
+<li>Рассчитаешь, насколько выбранная идея соответствует твоим финансовым целям.</li>
+<li>Составишь план первых действий на семь дней.</li>
+</ul>
+<p>Не нужно разбираться в астрологии, увольняться или покупать очередное профессиональное обучение.</p>
+<p>Начни с изучения собственных возможностей.</p>
+<p class="price"><strong>Стоимость практикума — 990 ₽.</strong></p>
+<a class="cta" href="#praktikum"><strong>Хочу узнать, на чём могу зарабатывать именно я →</strong></a></aside>
+      <a class="back" href="#znaki">Выбрать другой знак</a></article></section><section id="ryby" class="reading" aria-labelledby="ryby-title">
+      <article><h2 class="sign-title" id="ryby-title" tabindex="-1"><span aria-hidden="true" class="symbol">♓&#xFE0E;</span>Рыбы</h2>
+      <h3>Главный денежный код — воображение, чувствительность и творческое преобразование</h3>
+<p>Твоя сильная сторона — способность чувствовать эмоциональные оттенки происходящего, создавать образы и выражать то, что другим людям бывает сложно передать словами.</p>
+<p>Ты можешь использовать воображение, творческий подход, чувствительность и внимание к внутреннему состоянию человека.</p>
+<p>Эти способности способны проявляться не только в искусстве. Ты можешь привносить собственное видение, образность и эмоциональную составляющую в самые разные сферы деятельности.</p>
+<p>Для роста дохода важно превращать идеи и ощущения в конкретный результат, который другие люди могут увидеть, услышать или оценить.</p>
+<h3>Что тормозит твои деньги?</h3>
+<ul>
+<li><strong>Жизнь в мечтах.</strong> Представляешь желаемый результат, но не предпринимаешь конкретных действий.</li>
+<li><strong>Пассивность.</strong> Ждёшь подходящего момента или вдохновения.</li>
+<li><strong>Чрезмерная восприимчивость.</strong> Отказываешься от собственных идей под влиянием окружающих.</li>
+<li><strong>Жертвенность.</strong> Помогаешь другим, ущемляя собственные интересы.</li>
+<li><strong>Непрактичность.</strong> Создаёшь интересный результат, но не задумываешься, кому он может быть нужен.</li>
+<li><strong>Избегание реальности.</strong> Не проверяешь, насколько твои представления соответствуют реальным обстоятельствам.</li>
+</ul>
+<h3>Денежные сферы и модели</h3>
+<p><strong>Кино и театр.</strong> Режиссура, сценарное мастерство, создание постановок, работа с художественными образами.</p>
+<p><strong>Музыка и искусство.</strong> Музыкальная деятельность, живопись, иллюстрация, художественное творчество.</p>
+<p><strong>Фотография и видеотворчество.</strong> Создание визуальных историй, съёмка, монтаж, художественное оформление.</p>
+<p><strong>Литература.</strong> Писательство, художественные тексты, создание сценариев и эмоциональных историй.</p>
+<p><strong>Психология и эзотерика.</strong> Психологическая деятельность при наличии квалификации, астрология, исследование символических систем.</p>
+<p><strong>Фармацевтика и химическая промышленность.</strong> Аптечная деятельность, производство лекарственных средств, лабораторные направления, химические технологии.</p>
+<p><strong>Парфюмерия.</strong> Создание ароматов, ароматическая продукция, работа с парфюмерными композициями.</p>
+<p><strong>Туризм и иностранные языки.</strong> Организация путешествий, переводческая деятельность, проекты, связанные с другими культурами.</p>
+<p><strong>Морские и природные направления.</strong> География, морская деятельность, исследования, отрасли, связанные с жидкостями и нефтепродуктами.</p>
+<h4>Какие модели заработка стоит рассмотреть?</h4>
+<ul>
+<li>Индивидуальные творческие заказы.</li>
+<li>Продажа авторских произведений и материалов.</li>
+<li>Создание визуального, музыкального или художественного контента.</li>
+<li>Оказание специализированных услуг на основе имеющейся квалификации.</li>
+<li>Участие в культурных и творческих проектах.</li>
+<li>Создание продуктов, которые помогают людям получать определённые впечатления или эмоциональный отклик.</li>
+</ul>
+<p>Твоё воображение может иметь практическую ценность. Но для этого идею необходимо воплотить и дать другим людям возможность оценить результат.</p>
+<aside class="offer"><h3>А на чём могу зарабатывать именно я?</h3>
+<p>Теперь ты знаешь, какие качества твоего знака зодиака могут помочь тебе больше зарабатывать.</p>
+<p>Но наверняка заметила, что эти способности можно использовать в совершенно разных сферах деятельности.</p>
+<p>Как понять, какое направление подойдёт именно тебе? На какие знания и навыки стоит опираться? И с чего начать, если хочется получать дополнительный доход, но пока не хочется рисковать стабильностью?</p>
+<p>Для этого я создала астрологический практикум <strong>«На чём я ещё могу зарабатывать?»</strong>.</p>
+<p>С помощью простой пошаговой инструкции ты:</p>
+<ul>
+<li>Построишь свою натальную карту.</li>
+<li>Познакомишься со своими индивидуальными способностями.</li>
+<li>Узнаешь, какие знания и навыки уже можешь использовать для заработка.</li>
+<li>Подберёшь 2–3 возможных направления деятельности.</li>
+<li>Рассчитаешь, насколько выбранная идея соответствует твоим финансовым целям.</li>
+<li>Составишь план первых действий на семь дней.</li>
+</ul>
+<p>Не нужно разбираться в астрологии, увольняться или покупать очередное профессиональное обучение.</p>
+<p>Начни с изучения собственных возможностей.</p>
+<p class="price"><strong>Стоимость практикума — 990 ₽.</strong></p>
+<a class="cta" href="#praktikum"><strong>Хочу узнать, на чём могу зарабатывать именно я →</strong></a></aside>
+      <a class="back" href="#znaki">Выбрать другой знак</a></article></section>
+<section id="primer"><article><h2>ОДИН ЗНАК ЗОДИАКА, А ДЕНЕЖНЫЕ ВОЗМОЖНОСТИ СОВЕРШЕННО РАЗНЫЕ</h2>
+<p>Представь двух женщин. Обе Весы, обе хотят дополнительно зарабатывать 30 000 рублей в месяц.</p>
+<h4>Первая — настоящий дипломат</h4>
+<p>Она легко находит общий язык с людьми, умеет договариваться, разрешать спорные ситуации и находить решения, которые устраивают всех. Знакомые часто обращаются к ней за советом.</p>
+<p>Ей может быть интересно зарабатывать через переговоры, сотрудничество, работу с людьми и организацию совместных проектов.</p>
+<h4>Вторая — человек с прекрасным чувством вкуса</h4>
+<p>Она способна из обычных вещей создать что-то красивое, подобрать удачное сочетание цветов, преобразить пространство. Подруги постоянно спрашивают её совета по поводу одежды и оформления интерьера.</p>
+<p>Ей может быть гораздо интереснее зарабатывать через творчество, визуальное оформление и создание эстетичных вещей.</p>
+<p>А теперь представь, что первой мы предложим заниматься оформлением интерьеров, а второй — ежедневно вести переговоры с десятками людей.</p>
+<p>Возможно, обе справятся. Но получат ли они удовольствие от такой деятельности? Захотят ли заниматься этим регулярно? Смогут ли раскрыть свои способности в полной мере?</p>
+<p><strong>Вот почему недостаточно знать только свой знак зодиака.</strong></p>
+<p>Он помогает познакомиться с общими сильными сторонами, но не показывает всей картины твоих индивидуальных возможностей.</p>
+<p>В натальной карте есть дополнительные показатели, которые в рамках астрологии помогают исследовать:</p>
+<ul>
+<li>Какие способности у тебя наиболее выражены.</li>
+<li>Какие качества стоит использовать для заработка.</li>
+<li>Какие направления деятельности могут тебе подойти.</li>
+<li>Что мотивирует тебя больше зарабатывать.</li>
+<li>Как тебе проще перейти от идеи к действиям.</li>
+</ul>
+<p><strong>А вдруг среди твоих привычных занятий уже есть то, что ты могла бы превратить в дополнительный источник дохода, но пока даже не рассматриваешь такую возможность?</strong></p>
+<p>Именно для того, чтобы помочь тебе исследовать свои возможности, я создала астрологический практикум.</p></article></section>
+<section id="praktikum"><article><h2 tabindex="-1">НА ЧЁМ Я ЕЩЁ МОГУ ЗАРАБАТЫВАТЬ?</h2>
+<h3>Твоя личная карта возможностей на 2027 год</h3>
+<p>В этом практикуме мы пойдём гораздо дальше общих характеристик знаков зодиака.</p>
+<p>Ты самостоятельно построишь свою натальную карту по моей простой пошаговой инструкции, познакомишься со своими индивидуальными показателями и сопоставишь их с уже имеющимися знаниями, навыками и опытом.</p>
+<h4>В результате у тебя будет:</h4>
+<ul>
+<li>До трёх возможных направлений дополнительного заработка.</li>
+<li>Понимание своих сильных сторон.</li>
+<li>Твой личный денежный мотиватор.</li>
+<li>Одно направление, которое захочешь проверить первым.</li>
+<li>Предварительный расчёт возможного заработка.</li>
+<li>Конкретный план действий на семь дней.</li>
+</ul>
+<p>Не нужно снова покупать обучение, увольняться или начинать всё с нуля.</p>
+<p>Сначала разберись, какие возможности у тебя уже есть.</p>
+<p>Возможно, ты гораздо ближе к своему дополнительному источнику дохода, чем сейчас думаешь.</p>
+<p class="price"><strong>Стоимость практикума — 990 рублей.</strong></p>
+<button class="cta buy" type="button" disabled>Купить практикум</button></article></section>
+<footer>С теплом, Наталья, твой астролог.</footer>
+</main><script>
+const readings = Array.from(document.querySelectorAll(".reading"));
+const choices = Array.from(document.querySelectorAll(".tile"));
+function syncReading() {
+  const target = location.hash.slice(1);
+  const selected = readings.find(section => section.id === target);
+  if (selected || !target || target === "znaki") {
+    for (const reading of readings) reading.hidden = reading !== selected;
+    for (const choice of choices) {
+      if (selected && choice.hash === "#" + selected.id) {
+        choice.setAttribute("aria-current", "location");
+      } else {
+        choice.removeAttribute("aria-current");
+      }
+    }
+  } else if (!readings.some(section => section.hidden)) {
+    for (const reading of readings) reading.hidden = true;
+  }
+  const heading = selected?.querySelector("h2") || document.getElementById(target)?.querySelector("h2");
+  if (heading) {
+    heading.focus({preventScroll:true});
+    heading.scrollIntoView({block:"start"});
+  }
+}
+window.addEventListener("hashchange", syncReading);
+syncReading();
+
+// Paste the HTTPS checkout URL for the practicum here when payment is ready.
+const checkoutUrl = "";
+if (checkoutUrl) {
+  const button = document.querySelector(".buy");
+  const link = document.createElement("a");
+  link.href = checkoutUrl;
+  link.className = button.className;
+  link.textContent = button.textContent;
+  button.replaceWith(link);
+}
+</script></body></html>
